@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -13,9 +14,14 @@ export default function Header() {
 
         {/* Логотип */}
         <Link href="/" className="flex items-center gap-3 group" onClick={closeMenu}>
-          <div className="w-10 h-10 rounded-full bg-slate-900 flex items-center justify-center text-white font-bold text-sm group-hover:bg-amber-600 transition-colors flex-shrink-0">
-            НК
-          </div>
+          <Image
+            src="/brand/nk-book.svg"
+            alt=""
+            width={56}
+            height={41}
+            className="shrink-0"
+            unoptimized
+          />
           <div className="block">
             <span className="block font-bold text-base sm:text-lg leading-tight text-slate-900">Надежда Кудрявцева</span>
             <span className="hidden sm:block text-[10px] text-slate-500 font-medium tracking-wider uppercase">Про систему осознанных изменений</span>
