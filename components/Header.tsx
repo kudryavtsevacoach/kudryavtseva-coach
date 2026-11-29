@@ -1,10 +1,12 @@
 'use client';
 
 import { useState } from 'react';
+import { usePathname } from 'next/navigation';
 import Link from 'next/link';
 import Image from 'next/image';
 
 export default function Header() {
+  const isHome = usePathname() === '/';
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const closeMenu = () => setIsMenuOpen(false);
 
@@ -22,7 +24,12 @@ export default function Header() {
             className="shrink-0"
             unoptimized
           />
-          <div className="block">
+          {isHome && (
+            <span className="text-base font-normal leading-tight text-[#102f50] sm:hidden">
+              Ясно мыслить<br />и замечать жизнь
+            </span>
+          )}
+          <div className={isHome ? 'hidden sm:block' : 'block'}>
             <span className="block font-bold text-base sm:text-lg leading-tight text-slate-900">Надежда Кудрявцева</span>
             <span className="hidden sm:block text-[10px] text-slate-500 font-medium tracking-wider uppercase">Про систему осознанных изменений</span>
           </div>
