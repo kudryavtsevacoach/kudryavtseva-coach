@@ -1,83 +1,97 @@
-import Link from 'next/link';
-import type { Metadata } from 'next';
+import type { Metadata } from "next";
+import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: 'Для команд бизнеса | Надежда Кудрявцева',
-  description: 'Ассессмент-центр, образовательные проекты и разработка матриц компетенций — измеримая программа развития лидерства для HR-директоров и T&D.',
+  title: "Командам и HR | Надежда Кудрявцева",
+  description:
+    "Сопровождаю лидера и команды, когда они хотят изменить то, как работают вместе, чтобы достигать результатов в период неопределённости.",
 };
 
-export default function ForTeamsPage() {
+export default function Page() {
   return (
-    <>
-      {/* --- ЗАГОЛОВОК --- */}
-      <section className="relative overflow-hidden pt-16 pb-16 lg:pt-20 lg:pb-20">
-        <div className="pointer-events-none absolute -top-40 -right-40 w-[36rem] h-[36rem] bg-amber-100/50 rounded-full blur-3xl" />
-        <div className="pointer-events-none absolute -bottom-32 -left-32 w-[28rem] h-[28rem] bg-slate-100 rounded-full blur-3xl" />
+    <div id="teams" className="nk-home preview-page">
+      <section className="section preview-intro">
+        <div className="wrap">
+          <Link className="text-link" href="/services/business">
+            Все услуги для бизнеса
+          </Link>
+          <h1>Командам и HR</h1>
 
-        <div className="relative max-w-4xl mx-auto px-6 text-center">
-          <h1 className="text-3xl lg:text-5xl font-bold tracking-tight text-slate-900 leading-[1.15] mb-6">
-            Команда есть. Системы развития человеческого капитала — нет
-          </h1>
-          <p className="text-lg lg:text-xl text-slate-600 leading-relaxed max-w-2xl mx-auto">
-            Для HR-директоров и T&amp;D, которым нужна измеримая программа развития лидерства с данными до и после.
+          <p className="preview-lead">
+            Сопровождаю лидера и команды, когда они хотят изменить то, как
+            работают вместе, чтобы достигать результатов в период
+            неопределённости.
           </p>
-        </div>
-      </section>
 
-      {/* --- ФОРМАТЫ РАБОТЫ --- */}
-      <section className="py-16 lg:py-20 bg-white">
-        <div className="max-w-6xl mx-auto px-6">
-          <div className="grid md:grid-cols-3 gap-6 lg:gap-8">
-            <div className="group relative bg-slate-50 hover:bg-white border border-slate-100 hover:border-slate-900 p-8 rounded-[2rem] transition-all duration-300 hover:shadow-xl hover:shadow-slate-200/60 hover:-translate-y-1">
-              <div className="relative w-14 h-14 bg-emerald-100 rounded-2xl flex items-center justify-center mb-6 text-2xl group-hover:scale-110 transition-transform">🎯</div>
-              <h2 className="relative text-lg font-bold text-slate-900 mb-4">Ассессмент-центр</h2>
-              <p className="relative text-slate-600 leading-relaxed">
-                Объективная оценка управленческих компетенций команды методом рабочей симуляции — с картой сильных сторон и зон развития.
-              </p>
-            </div>
+          <div className="preview-grid">
+            <article className="preview-card">
+              <h2>
+                Оценка управленческих компетенций методом ассессмент-центра
+              </h2>
 
-            <div className="group relative bg-slate-50 hover:bg-white border border-slate-100 hover:border-slate-900 p-8 rounded-[2rem] transition-all duration-300 hover:shadow-xl hover:shadow-slate-200/60 hover:-translate-y-1">
-              <div className="relative w-14 h-14 bg-emerald-100 rounded-2xl flex items-center justify-center mb-6 text-2xl group-hover:scale-110 transition-transform">📐</div>
-              <h2 className="relative text-lg font-bold text-slate-900 mb-4">Образовательные проекты и матрицы компетенций</h2>
-              <p className="relative text-slate-600 leading-relaxed">
-                Разработка модели компетенций под задачи бизнеса и программ обучения, которые в неё встраиваются.
+              <p>
+                По рабочим упражнениям и управленческим диалогам оцениваю, как
+                руководители действуют в типичных ситуациях.
               </p>
-            </div>
 
-            <div className="group relative bg-slate-50 hover:bg-white border border-slate-100 hover:border-slate-900 p-8 rounded-[2rem] transition-all duration-300 hover:shadow-xl hover:shadow-slate-200/60 hover:-translate-y-1">
-              <div className="relative w-14 h-14 bg-emerald-100 rounded-2xl flex items-center justify-center mb-6 text-2xl group-hover:scale-110 transition-transform">🎲</div>
-              <h2 className="relative text-lg font-bold text-slate-900 mb-4">Практикумы и деловые игры</h2>
-              <p className="relative text-slate-600 leading-relaxed">
-                Командные форматы для отработки управленческих навыков в безопасной, но реалистичной среде.
+              <p>
+                <strong>Результат.</strong> Индивидуальные профили компетенций и
+                объективная база для решений о развитии команды.
               </p>
-            </div>
-          </div>
-        </div>
-      </section>
+            </article>
 
-      {/* --- CTA --- */}
-      <section className="py-16 lg:py-20 bg-[#FAFAF9]">
-        <div className="max-w-5xl mx-auto px-6">
-          <div className="relative overflow-hidden rounded-[2.5rem] bg-slate-900 px-8 py-16 lg:px-20 lg:py-20 text-center text-white shadow-2xl shadow-slate-900/20">
-            <div className="pointer-events-none absolute -top-24 -right-24 w-96 h-96 bg-amber-500/20 rounded-full blur-3xl" />
-            <div className="pointer-events-none absolute -bottom-24 -left-24 w-96 h-96 bg-slate-700/30 rounded-full blur-3xl" />
-            <div className="relative">
-              <h2 className="text-3xl lg:text-4xl font-bold mb-6">Обсудим задачи вашей команды?</h2>
-              <p className="text-lg text-slate-300 mb-10 leading-relaxed max-w-2xl mx-auto">
-                Расскажите о ситуации в команде — предложу формат диагностики и программу под ваш запрос.
+            <article className="preview-card">
+              <h2>Разработка матрицы компетенций под задачи компании</h2>
+
+              <p>
+                Определяем, какие навыки нужны руководителям в разных ролях и по
+                каким признакам можно оценить их развитие.
               </p>
-              <div className="flex flex-col sm:flex-row justify-center gap-4">
-                <Link href="/contacts" className="inline-flex justify-center bg-amber-600 hover:bg-amber-500 text-white px-8 py-4 rounded-full text-base font-semibold transition-all hover:shadow-xl hover:shadow-amber-900/30">
-                  Обсудить проект
-                </Link>
-                <Link href="/services" className="inline-flex justify-center bg-transparent border-2 border-white/30 hover:border-white text-white px-8 py-4 rounded-full text-base font-semibold transition-all">
-                  Все услуги
+            </article>
+
+            <article className="preview-card">
+              <h2>Практикумы и деловые игры</h2>
+
+              <p>
+                Отрабатываем управленческие навыки на ситуациях, близких к
+                задачам вашей команды.
+              </p>
+            </article>
+
+            <article className="preview-card">
+              <h2>Программа «Руководитель-лидер»</h2>
+
+              <p>Обучение системному делегированию по методике AGPromotion.</p>
+
+              <div className="actions">
+                <Link className="btn" href="/programs/rukovoditel-lider">
+                  Подробнее о программе
                 </Link>
               </div>
-            </div>
+            </article>
           </div>
         </div>
       </section>
-    </>
+
+      <section className="section service-next" aria-labelledby="teams-next">
+        <div className="wrap service-next-card">
+          <h2 id="teams-next">Обсудим задачи вашей команды?</h2>
+
+          <p>
+            Расскажите о ситуации в команде — предложу формат диагностики и
+            программу под ваш запрос.
+          </p>
+
+          <div className="actions">
+            <Link className="btn primary" href="/contacts">
+              Обсудить проект
+            </Link>{" "}
+            <Link className="btn service-next-secondary" href="/services">
+              Все услуги
+            </Link>
+          </div>
+        </div>
+      </section>
+    </div>
   );
 }

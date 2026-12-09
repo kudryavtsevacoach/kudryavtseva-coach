@@ -57,7 +57,7 @@ export default function Header() {
             </Link>
             <div className="absolute top-full left-0 w-72 bg-white border border-slate-100 rounded-xl shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 transform translate-y-2 group-hover:translate-y-0 p-2">
               <div className="p-3 hover:bg-slate-50 rounded-lg transition-colors">
-                <Link href="/services/for-leaders" className="block font-semibold text-slate-900 mb-1">Для предпринимателей и руководителей</Link>
+                <Link href="/services/for-leaders" className="block font-semibold text-slate-900 mb-1">Для собственников и руководителей</Link>
                 <p className="text-xs text-slate-500">Диагностика управленческих компетенций и развитие навыков делегирования</p>
               </div>
               <div className="p-3 hover:bg-slate-50 rounded-lg transition-colors">
@@ -65,8 +65,8 @@ export default function Header() {
                 <p className="text-xs text-slate-500">Ассессмент, образовательные проекты</p>
               </div>
               <div className="p-3 hover:bg-slate-50 rounded-lg transition-colors">
-                <Link href="/services/personal-growth" className="block font-semibold text-slate-900 mb-1">Для личного развития</Link>
-                <p className="text-xs text-slate-500">Индивидуальный коучинг и психологическая работа по запросу, Личная стратегия и пересборка, Проект «Искусство замечать»</p>
+                <Link href="/services/personal-growth" className="block font-semibold text-slate-900 mb-1">Для частных клиентов</Link>
+                <p className="text-xs text-slate-500">Индивидуальный коучинг и психологическая работа по запросу, Итоги. Фокус. Стратегия и внедрение стратегии</p>
               </div>
             </div>
           </div>
@@ -80,7 +80,7 @@ export default function Header() {
             <div className="absolute top-full left-0 w-72 bg-white border border-slate-100 rounded-xl shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 transform translate-y-2 group-hover:translate-y-0 p-2">
               <div className="p-3 hover:bg-slate-50 rounded-lg transition-colors">
                 <Link href="/programs#avtorskie" className="block font-semibold text-slate-900 mb-1">Авторские программы</Link>
-                <p className="text-xs text-slate-500">Пересборка, Искусство замечать, практикумы — мой авторский контент</p>
+                <p className="text-xs text-slate-500">Итоги. Фокус. Стратегия</p>
               </div>
               <div className="p-3 hover:bg-slate-50 rounded-lg transition-colors">
                 <Link href="/programs#partnerskie" className="block font-semibold text-slate-900 mb-1">Партнёрские программы</Link>
@@ -89,7 +89,7 @@ export default function Header() {
             </div>
           </div>
 
-          <Link href="/vishnevy-sad" style={{ whiteSpace: 'nowrap' }} className="px-3 py-2 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-colors">Искусство замечать</Link>
+          <Link href="/vishnevy-sad" style={{ whiteSpace: 'nowrap' }} className="px-3 py-2 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-colors">Авторский проект «Заговори»</Link>
 
           {/* Выпадающее меню БЛОГ */}
           <div className="relative group">
@@ -108,7 +108,7 @@ export default function Header() {
 
         <div className="flex items-center gap-2 sm:gap-3">
           {/* Кнопка CTA */}
-          <Link href="/contacts" className="hidden sm:inline-flex bg-slate-900 hover:bg-slate-800 text-white px-6 py-2.5 rounded-full text-sm font-semibold transition-all hover:shadow-lg">
+          <Link href="/contacts" className="site-register hidden sm:inline-flex">
             Записаться
           </Link>
 
@@ -138,16 +138,16 @@ export default function Header() {
             <Link href="/cases" onClick={closeMenu} className="px-3 py-2.5 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-colors">Кейсы</Link>
 
             <Link href="/services" onClick={closeMenu} className="pt-3 pb-1 px-3 text-xs font-semibold text-slate-400 uppercase tracking-wider">Услуги</Link>
-            <Link href="/services/for-leaders" onClick={closeMenu} className="px-3 py-2.5 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-colors">Для предпринимателей и руководителей</Link>
+            <Link href="/services/for-leaders" onClick={closeMenu} className="px-3 py-2.5 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-colors">Для собственников и руководителей</Link>
             <Link href="/services/for-teams" onClick={closeMenu} className="px-3 py-2.5 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-colors">Для команд бизнеса</Link>
-            <Link href="/services/personal-growth" onClick={closeMenu} className="px-3 py-2.5 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-colors">Для личного развития</Link>
+            <Link href="/services/personal-growth" onClick={closeMenu} className="px-3 py-2.5 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-colors">Для частных клиентов</Link>
 
             <Link href="/programs" onClick={closeMenu} className="pt-3 pb-1 px-3 text-xs font-semibold text-slate-400 uppercase tracking-wider">Программы</Link>
             <Link href="/programs#avtorskie" onClick={closeMenu} className="px-3 py-2.5 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-colors">Авторские программы</Link>
             <Link href="/programs#partnerskie" onClick={closeMenu} className="px-3 py-2.5 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-colors">Партнёрские программы</Link>
 
             <div className="pt-3" />
-            <Link href="/vishnevy-sad" onClick={closeMenu} style={{ whiteSpace: 'nowrap' }} className="px-3 py-2.5 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-colors">Искусство замечать</Link>
+            <Link href="/vishnevy-sad" onClick={closeMenu} style={{ whiteSpace: 'nowrap' }} className="px-3 py-2.5 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-colors">Авторский проект «Заговори»</Link>
 
             <span className="pt-3 pb-1 px-3 text-xs font-semibold text-slate-400 uppercase tracking-wider">Блог</span>
             <Link href="/blog" onClick={closeMenu} className="px-3 py-2.5 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-colors">Статьи</Link>
@@ -155,7 +155,7 @@ export default function Header() {
 
             <Link href="/contacts" onClick={closeMenu} className="px-3 py-2.5 hover:text-slate-900 hover:bg-slate-50 rounded-lg transition-colors">Контакты</Link>
 
-            <Link href="/contacts" onClick={closeMenu} className="mt-3 inline-flex justify-center bg-slate-900 hover:bg-slate-800 text-white px-6 py-3 rounded-full text-sm font-semibold transition-all">
+            <Link href="/contacts" onClick={closeMenu} className="site-register mt-3 inline-flex justify-center">
               Записаться
             </Link>
           </div>

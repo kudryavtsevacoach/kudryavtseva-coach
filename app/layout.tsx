@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import "./homepage.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
@@ -16,7 +17,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Надежда Кудрявцева | Психолог-аналитик, AQ бизнес-коуч",
-  description: "Архитектор развития. Помогаю лидерам и командам расти устойчиво через психологию управления и адаптивный интеллект.",
+  description:
+    "Архитектор развития. Помогаю лидерам и командам расти устойчиво через психологию управления и адаптивный интеллект.",
 };
 
 export default function RootLayout({
@@ -28,9 +30,7 @@ export default function RootLayout({
     <html lang="ru" className={`${geistSans.variable} ${geistMono.variable}`}>
       <body className="antialiased bg-[#FAFAF9] min-h-screen flex flex-col">
         <Header />
-        <main className="flex-grow">
-          {children}
-        </main>
+        <main className="flex-grow">{children}</main>
         <Footer />
       </body>
     </html>
