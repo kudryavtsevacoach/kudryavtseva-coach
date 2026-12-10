@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import "./homepage.css";
+import "./site-design.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
@@ -28,7 +29,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="ru" className={`${geistSans.variable} ${geistMono.variable}`}>
-      <body className="antialiased bg-[#FAFAF9] min-h-screen flex flex-col">
+      <body className="antialiased min-h-screen flex flex-col">
         <Header />
         <main className="flex-grow">{children}</main>
         <Footer />
