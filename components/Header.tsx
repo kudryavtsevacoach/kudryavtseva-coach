@@ -49,7 +49,7 @@ const navigation: (MenuLink & { children?: MenuLink[] })[] = [
     ],
   },
   { href: "/about", label: "Обо мне" },
-  { href: "/vishnevy-sad", label: "Заговори" },
+  { href: "/vishnevy-sad", label: "Авторский проект «Заговори»" },
   {
     href: "/blog",
     label: "Материалы",
